@@ -482,7 +482,7 @@ export default function BookingAndLocation({
                     <div className="p-2.5 rounded-lg bg-[#FAF8F5] border border-[#E5DFD6]">
                       <span className="block text-[#57534E]">평일 (월·화·수·금)</span>
                       <span className="font-num font-semibold text-[#1C1917] mt-0.5 block">
-                        11:00 – 21:00
+                        11:00 – 20:30
                       </span>
                     </div>
                     <div className="p-2.5 rounded-lg bg-[#FAF8F5] border border-[#E5DFD6]">

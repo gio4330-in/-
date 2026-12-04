@@ -79,8 +79,8 @@ export default function HeroSection({ onOpenBooking }: HeroSectionProps) {
             <div className="relative h-full min-h-[280px] sm:min-h-[380px] lg:min-h-[460px] rounded-xl overflow-hidden border border-[#E5DFD6] bg-[#F2EFEA]">
               {!imgError ? (
                 <img
-                  src="/src/assets/images/blog_salon_hero.jpg"
-                  alt="앤비스토리헤어 낙성대역점 실제 매장 인테리어 및 리셉션 전경"
+                  src="/src/assets/images/hero_salon_refined_1796358830477.jpg"
+                  alt="앤비스토리헤어 낙성대역점 인테리어 및 리셉션 전경"
                   referrerPolicy="no-referrer"
                   onError={() => setImgError(true)}
                   className="w-full h-full lg:h-full object-cover"
